@@ -1,0 +1,42 @@
+###  Yambo 4.1
+* [Yambo.4.1.2](https://github.com/yambo-code/yambo/archive/4.1.2.zip)
+* [Yambo.4.1.1](https://github.com/yambo-code/yambo/archive/4.1.1.zip)
+* [Yambo.4.1.1](https://github.com/yambo-code/yambo/archive/4.1.0.zip)
+
+***
+
+### Yambo 4.0
+* [Yambo.4.0.4](https://github.com/yambo-code/yambo/archive/4.0.4.zip)
+* [Yambo.4.0.3](https://github.com/yambo-code/yambo/archive/4.0.3.zip)
+* [Yambo.4.0.2](https://github.com/yambo-code/yambo/archive/4.0.2.zip)
+* [Yambo.4.0.1](https://github.com/yambo-code/yambo/archive/4.0.1.zip)
+* [Yambo.4.0.0](https://github.com/yambo-code/yambo/archive/4.0.0.zip)
+
+***
+
+###  Yambo 3.4
+* [Yambo.3.4.2](https://github.com/yambo-code/yambo/archive/3.4.2.zip)
+* [Yambo.3.4.1](https://github.com/yambo-code/yambo/archive/3.4.1.zip)
+* [Yambo.3.4.0](https://github.com/yambo-code/yambo/archive/3.4.0.zip)
+
+***
+
+###  Yambo 3.3
+* [Yambo.3.3.1](https://github.com/yambo-code/yambo/archive/3.3.1.zip)
+* [Yambo.3.3.0](https://github.com/yambo-code/yambo/archive/3.3.0.zip)
+
+***
+
+###  Yambo 3.2
+* [Yambo.3.2.6](https://github.com/yambo-code/yambo/archive/3.2.6.zip)
+* [Yambo.3.2.5](https://github.com/yambo-code/yambo/archive/3.2.5.zip)
+* [Yambo.3.2.4](https://github.com/yambo-code/yambo/archive/3.2.4.zip)
+* [Yambo.3.2.3](https://github.com/yambo-code/yambo/archive/3.2.3.zip)
+* [Yambo.3.2.2](https://github.com/yambo-code/yambo/archive/3.2.2.zip)
+* [Yambo.3.2.1](https://github.com/yambo-code/yambo/archive/3.2.1.zip)
+* [Yambo.3.2.0](https://github.com/yambo-code/yambo/archive/3.2.0.zip)
+
+***
+
+###  Yambo 3.1
+* [Yambo.3.1.2](https://github.com/yambo-code/yambo/archive/3.1.2.zip)
