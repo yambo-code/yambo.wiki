@@ -15,3 +15,18 @@
 * [Yambo.3.4.1](https://github.com/yambo-code/yambo/archive/3.4.1.tar.gz)
 * [Yambo.3.4.0](https://github.com/yambo-code/yambo/archive/3.4.0.tar.gz)
 
+###  Yambo 3.3
+* [Yambo.3.3.1](https://github.com/yambo-code/yambo/archive/3.3.1.tar.gz)
+* [Yambo.3.3.0](https://github.com/yambo-code/yambo/archive/3.3.0.tar.gz)
+
+###  Yambo 3.2
+* [Yambo.3.2.6](https://github.com/yambo-code/yambo/archive/3.2.6.tar.gz)
+* [Yambo.3.2.5](https://github.com/yambo-code/yambo/archive/3.2.5.tar.gz)
+* [Yambo.3.2.4](https://github.com/yambo-code/yambo/archive/3.2.4.tar.gz)
+* [Yambo.3.2.3](https://github.com/yambo-code/yambo/archive/3.2.3.tar.gz)
+* [Yambo.3.2.2](https://github.com/yambo-code/yambo/archive/3.2.2.tar.gz)
+* [Yambo.3.2.1](https://github.com/yambo-code/yambo/archive/3.2.1.tar.gz)
+* [Yambo.3.2.0](https://github.com/yambo-code/yambo/archive/3.2.0.tar.gz)
+
+###  Yambo 3.1
+* [Yambo.3.1.2](https://github.com/yambo-code/yambo/archive/3.1.2.tar.gz)
