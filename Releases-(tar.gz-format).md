@@ -1,4 +1,4 @@
-Once you choose the version you prefere (first two digits of the revision number) we suggest to always download the last patchlevel (third digit in the version number)
+Once you choose the version you prefere (first two digits of the version number) we suggest to always download the last patchlevel (third digit in the version number)
 
 ###  Yambo 4.1
 * [Yambo.4.1.2](https://github.com/yambo-code/yambo/archive/4.1.2.tar.gz)
