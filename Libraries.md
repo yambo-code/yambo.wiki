@@ -9,3 +9,4 @@ You do not need to download them. The libraries will be automatically downloaded
 * [slatec.tar.gz](https://github.com/yambo-code/yambo/files/783247/slatec.tar.gz)
 * [scalapack-2.0.2.tar.gz](https://github.com/yambo-code/yambo/files/783153/scalapack-2.0.2.tar.gz)
 * [petsc-3.7.4.tar.gz](https://github.com/yambo-code/yambo/files/783154/petsc-3.7.4.tar.gz)
+* [slepc-3.7.3.tar.gz](https://github.com/yambo-code/yambo/files/789647/slepc-3.7.3.tar.gz)
