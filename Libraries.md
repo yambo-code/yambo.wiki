@@ -10,3 +10,6 @@ You do not need to download them. The libraries will be automatically downloaded
 * [scalapack-2.0.2.tar.gz](https://github.com/yambo-code/yambo/files/783153/scalapack-2.0.2.tar.gz)
 * [petsc-3.7.4.tar.gz](https://github.com/yambo-code/yambo/files/783154/petsc-3.7.4.tar.gz)
 * [slepc-3.7.3.tar.gz](https://github.com/yambo-code/yambo/files/789647/slepc-3.7.3.tar.gz)
+* [fftw-3.3.6-pl1.tar.gz](https://github.com/yambo-code/yambo/files/838458/fftw-3.3.6-pl1.tar.gz)
+* [hdf5-1.8.18.tar.gz](https://github.com/yambo-code/yambo/files/838459/hdf5-1.8.18.tar.gz)
+
