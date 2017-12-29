@@ -19,4 +19,3 @@ You do not need to download them. The libraries will be automatically downloaded
 ### Older versions / no more used
 * [iotk-y1.2.1.tar.gz](https://github.com/yambo-code/yambo/files/783147/iotk-y1.2.1.tar.gz)
 * [netcdf-y4.1.3_v2.tar.gz](https://github.com/yambo-code/yambo/files/783148/netcdf-y4.1.3_v2.tar.gz)
-* [slatec](https://github.com/yambo-code/yambo/files/783247/slatec.tar.gz)
