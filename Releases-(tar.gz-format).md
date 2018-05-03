@@ -1,9 +1,13 @@
 Once you choose the version you prefere (first two digits of the version number) we suggest to always download the last patchlevel (third digit in the version number)
 
 ###  Yambo 4.2 
+
+```(Warning: in version 4.2 the I/O of the WFs changed; to use older SAVE folders run "ypp -z")```
+
+* [Yambo.4.2.2](https://github.com/yambo-code/yambo/archive/4.2.2.tar.gz) 
 * [Yambo.4.2.1](https://github.com/yambo-code/yambo/archive/4.2.1.tar.gz) 
 * [Yambo.4.2.0](https://github.com/yambo-code/yambo/archive/4.2.0.tar.gz) 
-```(Warning: in version 4.2.0 the I/O of the WFs changed; to use older SAVE folders run "ypp -z")```
+
 
 ***
 
