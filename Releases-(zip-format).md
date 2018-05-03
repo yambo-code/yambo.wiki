@@ -1,6 +1,6 @@
 Once you choose the version you prefer (first two digits of the version number) we suggest to always download the last patchlevel (third digit in the version number)
 
-###  Yambo 4.1
+###  Yambo 4.2
 
 ```(Warning: in version 4.2 the WFs I/O changed; to use older SAVE folders run "ypp -z")```
 
