@@ -2,7 +2,7 @@ Once you choose the version you prefer (first two digits of the version number) 
 
 ###  Yambo 4.1
 
-```(Warning: in version 4.2.0 the WFs I/O changed; to use older SAVE folders run "ypp -z")```
+```(Warning: in version 4.2 the WFs I/O changed; to use older SAVE folders run "ypp -z")```
 
 * [Yambo.4.2.2](https://github.com/yambo-code/yambo/archive/4.2.2.zip)
 * [Yambo.4.2.1](https://github.com/yambo-code/yambo/archive/4.2.1.zip)
