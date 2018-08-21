@@ -16,13 +16,13 @@ Once you choose the version you prefer (first two digits of the version number) 
 * [Yambo.4.1.4](https://github.com/yambo-code/yambo/archive/4.1.4.tar.gz) [2017/07/19]
 * [Yambo.4.1.3](https://github.com/yambo-code/yambo/archive/4.1.3.tar.gz) 
 * [Yambo.4.1.2](https://github.com/yambo-code/yambo/archive/4.1.2.tar.gz) [2017/02/17]
-* [Yambo.4.1.1](https://github.com/yambo-code/yambo/archive/4.1.1.tar.gz)
+* [Yambo.4.1.1](https://github.com/yambo-code/yambo/archive/4.1.1.tar.gz) [2016/10/25]
 * [Yambo.4.1.0](https://github.com/yambo-code/yambo/archive/4.1.0.tar.gz) [2016/09/12]
 
 ***
 
 ### Yambo 4.0 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.0.0)
-* [Yambo.4.0.4](https://github.com/yambo-code/yambo/archive/4.0.4.tar.gz) 
+* [Yambo.4.0.4](https://github.com/yambo-code/yambo/archive/4.0.4.tar.gz) [2016/07/22]
 * [Yambo.4.0.3](https://github.com/yambo-code/yambo/archive/4.0.3.tar.gz) [2016/06/20]
 * [Yambo.4.0.2](https://github.com/yambo-code/yambo/archive/4.0.2.tar.gz) [2015/10/27]
 * [Yambo.4.0.1](https://github.com/yambo-code/yambo/archive/4.0.1.tar.gz) [2015/06/18]
