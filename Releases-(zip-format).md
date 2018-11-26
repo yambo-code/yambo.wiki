@@ -2,6 +2,7 @@ Once you choose the version you prefer (first two digits of the version number) 
 
 ###  Yambo 4.3
 
+* [Yambo.4.3.1](https://github.com/yambo-code/yambo/archive/4.3.1.zip) 
 * [Yambo.4.3.0](https://github.com/yambo-code/yambo/archive/4.3.0.zip)
 
 ###  Yambo 4.2
