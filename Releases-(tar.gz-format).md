@@ -11,6 +11,7 @@ Once you choose the version you prefer (first two digits of the version number) 
 
 ```(Warning: in version 4.2 the WFs I/O changed; to use older SAVE folders run "ypp -z")```
 
+* [Yambo.4.2.5](https://github.com/yambo-code/yambo/archive/4.2.5.tar.gz) [2018/07/26]
 * [Yambo.4.2.4](https://github.com/yambo-code/yambo/archive/4.2.4.tar.gz) [2018/09/21]
 * [Yambo.4.2.3](https://github.com/yambo-code/yambo/archive/4.2.3.tar.gz) [2018/08/21]
 * [Yambo.4.2.2](https://github.com/yambo-code/yambo/archive/4.2.2.tar.gz) [2018/05/02]
