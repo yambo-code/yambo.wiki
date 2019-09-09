@@ -2,7 +2,7 @@ Once you choose the version you prefer (first two digits of the version number) 
 
 ###  Yambo 4.4 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.4.0)
 
-* [Yambo.4.4.0](https://github.com/yambo-code/yambo/archive/4.4.0.tar.gz) [2019/09/202]
+* [Yambo.4.4.0](https://github.com/yambo-code/yambo/archive/4.4.0.tar.gz) [2019/09/22]
 
 ###  Yambo 4.3 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.3.0)
 
