@@ -15,8 +15,8 @@ You do not need to download them. The libraries will be automatically downloaded
 * [fftw-3.3.6-pl1.tar.gz](https://github.com/yambo-code/yambo/files/838458/fftw-3.3.6-pl1.tar.gz)
 * [fftqe.tar.gz](https://github.com/yambo-code/yambo/files/844228/fftqe.tar.gz)
 * [hdf5-1.8.18.tar.gz](https://github.com/yambo-code/yambo/files/838459/hdf5-1.8.18.tar.gz)
-* [futile-1.0] https://github.com/yambo-code/yambo/files/3900885/futile-yambo.tar.gz
-* [yaml-0.2.2] https://github.com/yambo-code/yambo/files/3901837/yaml-0.2.2.tar.gz
+* [futile-1.0](https://github.com/yambo-code/yambo/files/3900885/futile-yambo.tar.gz)
+* [yaml-0.2.2](https://github.com/yambo-code/yambo/files/3901837/yaml-0.2.2.tar.gz)
 
 ### Older versions / no more used
 * [iotk-y1.2.1.tar.gz](https://github.com/yambo-code/yambo/files/783147/iotk-y1.2.1.tar.gz)
