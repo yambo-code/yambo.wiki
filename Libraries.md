@@ -1,5 +1,17 @@
-Following a list of libraries which are part of the yambo code distribution.
-You do not need to download them. The libraries will be automatically downloaded, if needed, when building the source "make yambo"
+# Internal Libraries
+
+As part of the modularization of the Yambo code, one of the goals is to split the source into different blocks (or modules), and eventually promote them into libraries. So far we created, as an experimental library, the driver library.
+The source code of the library is not contained anymore in the main repo of the yambo code, but it has been moved in a submodule
+https://github.com/yambo-code/yambo-libraries
+
+This is the latest release of the driver
+* [driver-0.0.2.tar.gz](https://github.com/yambo-code/yambo-libraries/archive/0.0.2.tar.gz)
+
+
+# External Libraries
+
+Following a list of libraries that are part of the Yambo code distribution.
+You do not need to download them. The libraries will be automatically downloaded if needed when building the source "make yambo"
 
 * [lapack-3.9.0.tar.gz](https://github.com/yambo-code/yambo/files/5815600/lapack-3.9.0.tar.gz)
 * [netcdf-fortran-4.5.3.tar.gz](https://github.com/yambo-code/yambo/files/5815675/netcdf-fortran-4.5.3.tar.gz)
