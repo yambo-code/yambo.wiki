@@ -2,6 +2,7 @@
 
 As part of the modularization of the Yambo code, one of the goals is to split the source into different blocks (or modules), and eventually promote them into libraries. So far we created, as an experimental library, the driver library.
 The source code of the library is not contained anymore in the main repo of the yambo code, but it has been moved in a submodule
+
 https://github.com/yambo-code/yambo-libraries
 
 This is the latest release of the driver
