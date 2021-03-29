@@ -2,6 +2,7 @@ You do not need to download the following files.
 The libraries will be automatically downloaded if needed when building the source "make yambo"
 
 In case you are going to compile yambo on a machine that does not have access to the internet, you can first get all needed files in the proper place just entering the yambo source and running (option available since version 5.0)
+
 `./sbin/download_all_libs.sh`
 
 # Internal Libraries (Needed since yambo 5.0)
