@@ -1,7 +1,9 @@
 Once you choose the version you prefer (first two digits of the version number) we suggest to always download the last patchlevel (third digit in the version number)
 
 ###  Yambo 5.0
-* [Yambo.5.0.1](https://github.com/yambo-code/yambo/archive/5.0.1.zip) [2020/03/30]
+* [Yambo.5.0.3](https://github.com/yambo-code/yambo/archive/5.0.3.zip) 
+* [Yambo.5.0.2](https://github.com/yambo-code/yambo/archive/5.0.2.zip)
+* [Yambo.5.0.1](https://github.com/yambo-code/yambo/archive/5.0.1.zip) [2021/03/30]
 * [Yambo.5.0.0](https://github.com/yambo-code/yambo/archive/5.0.0.zip) 
 
 
