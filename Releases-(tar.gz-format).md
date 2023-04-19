@@ -1,6 +1,7 @@
 Once you choose the version you prefer (first two digits of the version number) we suggest always downloading the last patch--level (third digit in the version number)
 
 ###  Yambo 5.1 [Release notes](https://github.com/yambo-code/yambo/releases/tag/5.1.0)
+* [Yambo.5.1.2](https://github.com/yambo-code/yambo/archive/refs/tags/5.1.2.tar.gz) [2023/04/19]
 * [Yambo.5.1.1](https://github.com/yambo-code/yambo/archive/refs/tags/5.1.1.tar.gz) [2022/07/25]
 * [Yambo.5.1.0](https://github.com/yambo-code/yambo/archive/refs/tags/5.1.0.tar.gz) [2022/05/12]
 
