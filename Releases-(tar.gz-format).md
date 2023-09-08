@@ -22,12 +22,12 @@ Once you choose the version you prefer (first two digits of the version number) 
 * [Yambo.4.5.1](https://github.com/yambo-code/yambo/archive/4.5.1.tar.gz) [2020/02/14]
 * [Yambo.4.5.0](https://github.com/yambo-code/yambo/archive/4.5.0.tar.gz) [2020/01/02]
 
-###  Yambo 4.4 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.4.0)
+###  Yambo 4.4 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.4.1)
 
 * [Yambo.4.4.1](https://github.com/yambo-code/yambo/archive/4.4.1.tar.gz) [2020/02/14]
 * [Yambo.4.4.0](https://github.com/yambo-code/yambo/archive/4.4.0.tar.gz) [2019/09/02]
 
-###  Yambo 4.3 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.3.0)
+###  Yambo 4.3 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.3.3)
 
 * [Yambo.4.3.3](https://github.com/yambo-code/yambo/archive/4.3.3.tar.gz) [2019/07/26]
 * [Yambo.4.3.2](https://github.com/yambo-code/yambo/archive/4.3.2.tar.gz) [2019/02/19]
@@ -35,7 +35,7 @@ Once you choose the version you prefer (first two digits of the version number) 
 * [Yambo.4.3.0](https://github.com/yambo-code/yambo/archive/4.3.0.tar.gz) [2018/08/28]
 
 
-###  Yambo 4.2 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.2.0)
+###  Yambo 4.2 [Release notes](https://github.com/yambo-code/yambo/releases/tag/4.2.5)
 
 ```(Warning: in version 4.2 the WFs I/O changed; to use older SAVE folders run "ypp -z")```
 
