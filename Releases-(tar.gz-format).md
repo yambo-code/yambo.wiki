@@ -1,7 +1,7 @@
 Once you choose the version you prefer (first two digits of the version number) we suggest always downloading the last patch--level (third digit in the version number)
 
 ###  Yambo 5.3 [Release notes](https://github.com/yambo-code/yambo/releases/tag/5.3.0)
-* [Yambo.5.2.4](https://github.com/yambo-code/yambo/archive/refs/tags/5.3.0.tar.gz) [2025/01/16]
+* [Yambo.5.3.0](https://github.com/yambo-code/yambo/archive/refs/tags/5.3.0.tar.gz) [2025/01/16]
 
 ###  Yambo 5.2 [Release notes](https://github.com/yambo-code/yambo/releases/tag/5.2.4)
 * [Yambo.5.2.4](https://github.com/yambo-code/yambo/archive/refs/tags/5.2.4.tar.gz) [2024/10/02] (fixed issue with driver, which is preventing 5.2.3 from running)
